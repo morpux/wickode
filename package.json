@@ -1,0 +1,18 @@
+{
+  "name": "wickode",
+  "version": "1.0.0",
+  "description": "Wickode — Interactive Paper Trading Terminal, Visual Neural Pipeline (L0–L4) & Multi-Pair Strategy Ranking (L6) powered by public market feeds.",
+  "homepage": "https://wickode.xyz",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "scripts": {
+    "dev": "npx -y serve public -l 3020",
+    "build:public": "node scripts/build-public.js",
+    "firebase:emulate": "npm run build:public && npx -y firebase-tools@latest emulators:start --only hosting",
+    "firebase:deploy": "npm run build:public && npx -y firebase-tools@latest deploy --only hosting"
+  },
+  "devDependencies": {
+    "csso": "^5.0.5",
+    "javascript-obfuscator": "^5.1.0",
+    "terser": "^5.46.0"
+  }
+}
